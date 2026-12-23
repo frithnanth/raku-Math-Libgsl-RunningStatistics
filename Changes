@@ -1,6 +1,8 @@
 Revision history for Math-Libgsl-RunningStatistics
 
 {{$NEXT}}
+
+0.0.3  2026-12-23T18:40:00Z
     - Add support for MacOS
 
 0.0.2  2022-12-06T15:07:22+01:00
